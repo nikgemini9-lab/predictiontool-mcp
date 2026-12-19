@@ -35,6 +35,11 @@ claude mcp add --transport http predictiontool https://predictiontool.ai/mcp
 { "servers": { "predictiontool": { "type": "http", "url": "https://predictiontool.ai/mcp" } } }
 ```
 
+**Gemini CLI**
+```bash
+gemini extensions install https://github.com/nikgemini9-lab/predictiontool-mcp
+```
+
 ## Example prompts
 
 - "What are the odds the Fed cuts rates in January?"

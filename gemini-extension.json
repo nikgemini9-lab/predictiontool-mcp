@@ -1,0 +1,10 @@
+{
+  "name": "predictiontool",
+  "version": "1.0.0",
+  "description": "Live Polymarket and Kalshi prediction market odds with dated AI probability estimates. Free, read-only, no key.",
+  "mcpServers": {
+    "predictiontool": {
+      "httpUrl": "https://predictiontool.ai/mcp"
+    }
+  }
+}
